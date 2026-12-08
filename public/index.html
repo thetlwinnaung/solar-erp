@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solar ERP</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div id="login" class="login-wrap">
+  <form class="card login-card" id="loginForm">
+    <h1>Solar ERP</h1>
+    <p class="muted">Sign in to continue</p>
+    <label>Email</label>
+    <input id="email" type="email" value="owner@solarerp.local" required>
+    <label>Password</label>
+    <input id="password" type="password" value="ChangeMe@123" required>
+    <button class="btn primary full" type="submit">Login</button>
+    <div id="loginError" class="error"></div>
+  </form>
+</div>
+
+<div id="app" class="hidden">
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+    <div class="brand">Solar ERP</div>
+    <div class="spacer"></div>
+    <div class="user-chip"><span id="userName"></span><small id="userRole"></small></div>
+    <button class="btn ghost" id="logoutBtn">Logout</button>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" id="sidebar">
+      <a href="#/dashboard" data-nav>Dashboard</a>
+      <a href="#/leads" data-nav>Leads</a>
+      <a href="#/customers" data-nav>Customers</a>
+      <a href="#/surveys" data-nav>Site Surveys</a>
+      <a href="#/calculator" data-nav>Solar Calculator</a>
+      <a href="#/quotations" data-nav>Quotations</a>
+      <a href="#/products" data-nav>Products</a>
+      <a href="#/users" data-nav>Users</a>
+      <a href="#/account" data-nav>My Account</a>
+    </nav>
+    <main id="view" class="view"></main>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>
